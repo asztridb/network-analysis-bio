@@ -44,30 +44,31 @@ In the personalized analysis, the seed set consists of aging-related proteins:
 - Personalized PageRank strongly prioritizes the seed proteins and their immediate network neighborhood, highlighting pathways related to DNA damage response and longevity signaling.
 - The comparison demonstrates how personalized PageRank shifts the focus from global connectivity to biologically relevant local structure.
 
-### Personalized PageRank highlights aging-related subnetworks
-
 ![Personalized PageRank on a PPI-like network](results/figures/toy_ppi_network_top_pagerank.png)
 
 *Visualization of a toy protein–protein interaction network.  
 Node size is increased for proteins with the highest personalized PageRank scores using TP53, SIRT1, and FOXO3 as seed proteins.*
 
-
 ---
 
 ## Repository Structure
 
+```text
 network-analysis-bio/
-├── data/
-│ └── raw/ # raw interaction data (not tracked)
 ├── notebooks/
-│ └── 01_network_analysis.ipynb
+│   └── 01_network_analysis.ipynb
 ├── src/
-│ ├── analysis.py # PageRank computation
-│ ├── viz.py # network visualization
-│ └── io.py # path handling utilities
+│   ├── analysis.py        # PageRank computation
+│   ├── viz.py             # network visualization
+│   └── io.py              # path handling utilities
 ├── results/
-│ └── figures/ # generated figures
+│   └── figures/
+│       └── toy_ppi_network_top_pagerank.png
+├── data/
+│   └── raw/               # toy interaction data (not tracked)
+├── requirements.txt
 └── README.md
+```
 
 ---
 
